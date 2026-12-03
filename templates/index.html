@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        ThyroidAI | Cancer Risk Prediction
+    </title>
+
+    <link rel="stylesheet"
+          href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- Background -->
+
+    <div class="orb orb-one"></div>
+
+    <div class="orb orb-two"></div>
+
+    <div class="orb orb-three"></div>
+
+
+    <!-- Main -->
+
+    <main class="main-container">
+
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="brand-icon">
+                🧬
+            </div>
+
+            <div>
+
+                <h1>
+                    Thyroid<span>AI</span>
+                </h1>
+
+                <p>
+                    Multi-Model Cancer Risk Intelligence
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- Hero -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="badge">
+                    AI POWERED
+                </span>
+
+                <h2>
+                    Thyroid Cancer
+                    <span>Risk Assessment</span>
+                </h2>
+
+                <p>
+                    Analyze patient information using five
+                    machine learning algorithms and determine
+                    the final risk level using majority voting.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Form -->
+
+        <form id="predictionForm">
+
+
+            <!-- Patient -->
+
+            <div class="section-header">
+
+                <div class="number">
+                    01
+                </div>
+
+                <div>
+
+                    <h3>
+                        Patient Information
+                    </h3>
+
+                    <p>
+                        Basic demographic information
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-grid">
+
+
+                <div class="field">
+
+                    <label>
+                        Age
+                    </label>
+
+                    <input
+                        type="number"
+                        id="Age"
+                        placeholder="Enter age"
+                        min="1"
+                        max="120"
+                        required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Gender
+                    </label>
+
+                    <select
+                        id="Gender"
+                        required>
+
+                        <option value="">
+                            Select gender
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Country
+                    </label>
+
+                    <select
+                        id="Country"
+                        required>
+
+                        <option value="">
+                            Select country
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Ethnicity
+                    </label>
+
+                    <select
+                        id="Ethnicity"
+                        required>
+
+                        <option value="">
+                            Select ethnicity
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Risk Factors -->
+
+            <div class="section-header">
+
+                <div class="number">
+                    02
+                </div>
+
+                <div>
+
+                    <h3>
+                        Risk Factors
+                    </h3>
+
+                    <p>
+                        Medical history and lifestyle factors
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-grid">
+
+
+                <div class="field">
+
+                    <label>
+                        Family History
+                    </label>
+
+                    <select
+                        id="Family_History"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Radiation Exposure
+                    </label>
+
+                    <select
+                        id="Radiation_Exposure"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Iodine Deficiency
+                    </label>
+
+                    <select
+                        id="Iodine_Deficiency"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Smoking
+                    </label>
+
+                    <select
+                        id="Smoking"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Obesity
+                    </label>
+
+                    <select
+                        id="Obesity"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Diabetes
+                    </label>
+
+                    <select
+                        id="Diabetes"
+                        required>
+
+                        <option value="">
+                            Select
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Measurements -->
+
+            <div class="section-header">
+
+                <div class="number">
+                    03
+                </div>
+
+                <div>
+
+                    <h3>
+                        Clinical Measurements
+                    </h3>
+
+                    <p>
+                        Thyroid-related measurements
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-grid">
+
+
+                <div class="field">
+
+                    <label>
+                        TSH Level
+                    </label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="TSH_Level"
+                        placeholder="Enter TSH"
+                        required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        T3 Level
+                    </label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="T3_Level"
+                        placeholder="Enter T3"
+                        required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        T4 Level
+                    </label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="T4_Level"
+                        placeholder="Enter T4"
+                        required>
+
+                </div>
+
+
+                <div class="field">
+
+                    <label>
+                        Nodule Size
+                    </label>
+
+                    <input
+                        type="number"
+                        step="any"
+                        id="Nodule_Size"
+                        placeholder="Enter nodule size"
+                        required>
+
+                </div>
+
+            </div>
+
+
+            <!-- Predict -->
+
+            <button
+                type="submit"
+                id="predictButton"
+                class="predict-button">
+
+                <span>
+                    Analyze Thyroid Risk
+                </span>
+
+                <span class="arrow">
+                    →
+                </span>
+
+            </button>
+
+
+        </form>
+
+
+        <!-- Loading -->
+
+        <div
+            id="loading"
+            class="loading hidden">
+
+            <div class="spinner"></div>
+
+            <h3>
+                Analyzing Patient Data
+            </h3>
+
+            <p>
+                Running 5 machine learning models...
+            </p>
+
+        </div>
+
+
+        <!-- Results -->
+
+        <section
+            id="results"
+            class="results hidden">
+
+
+            <!-- Final -->
+
+            <div
+                id="finalCard"
+                class="final-card">
+
+                <div class="final-label">
+                    FINAL AI PREDICTION
+                </div>
+
+                <div
+                    id="finalPrediction"
+                    class="final-prediction">
+
+                    LOW
+
+                </div>
+
+                <div
+                    id="voteText"
+                    class="vote-text">
+
+                    3 out of 5 models agree
+
+                </div>
+
+            </div>
+
+
+            <!-- Explanation -->
+
+            <div class="explanation">
+
+                <div class="explanation-icon">
+                    ✦
+                </div>
+
+                <div>
+
+                    <h3>
+                        Why is this the final result?
+                    </h3>
+
+                    <p id="explanationText"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Model Comparison -->
+
+            <div class="results-title">
+
+                <h3>
+                    Model Comparison
+                </h3>
+
+                <p>
+                    Individual predictions from all five algorithms
+                </p>
+
+            </div>
+
+
+            <div
+                id="modelResults"
+                class="model-grid">
+
+            </div>
+
+
+            <!-- Voting -->
+
+            <div class="voting-card">
+
+                <h3>
+                    Majority Voting Analysis
+                </h3>
+
+                <div
+                    id="voteBars">
+                </div>
+
+            </div>
+
+
+            <!-- New Prediction -->
+
+            <button
+                onclick="resetPrediction()"
+                class="new-button">
+
+                ← Make New Prediction
+
+            </button>
+
+
+        </section>
+
+
+    </main>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
