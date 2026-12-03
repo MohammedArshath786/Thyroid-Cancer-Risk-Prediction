@@ -69,6 +69,8 @@ project/
 
 4. **Open in your browser:** http://127.0.0.1:8000
 
+5. **🔗 Live Demo:** [https://thyroid-cancer-risk-prediction.onrender.com](https://thyroid-cancer-risk-prediction.onrender.com)
+
 ## API Endpoints
 
 | Method | Endpoint | Description |
